@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>btn-información Nutricional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <a href="inicio.html" class="backbutton">← Volver a la pagina principal</a>
+    
+    <div class="Contenedorprincipal">
+        <div class="card">
+            <div class="header">
+               <h1>Seleciona la opccion de nutrición </h1>
+
+  <button onclick="selectAction('nutricion')"> Buscar la tabla Nutricional</button>
+ 
+            </div>
+            
+            <blockquote id="Contenedorrespuesta" class="respuesta">
+                <p id="texto-cita" class="texto-respuesta"> Aqui recibiras tu respuesta</p>
+            </blockquote>
+            
+            <button id="btn-informacion" class="btn-primary">
+                <span class="btn-text">Obtener resultado
+                 
+                </span>
+            </button>
+            
+        
+            <div id="historial-datos" class="historial-container"></div>
+
+
+
+        </div>
+    </div>
+    <script src="apiws.js"></script>
+</body>
+</html>

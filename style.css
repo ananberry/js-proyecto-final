@@ -1,0 +1,123 @@
+body {
+ 
+    background-color: #f7fcf7; 
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    flex-direction: column; 
+    padding: 20px;
+}
+
+h1 {
+    color: #2a9442; 
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+.backbutton {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: 1px solid #4CAF50;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.backbutton:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+
+.Contenedorprincipal {
+    width: 100%;
+    max-width: 500px; 
+    margin-top: 50px; 
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #8bc34a; 
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+button {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header button {
+    background-color: #6a1b9a; 
+    color: white;
+}
+
+.header button:hover {
+    background-color: #4a0072;
+    transform: translateY(-2px);
+}
+
+
+.btn-primary {
+    background-color: #4CAF50; 
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #388e3c;
+    transform: translateY(-2px);
+}
+
+
+
+.respuesta {
+    background-color: #e8f5e9; 
+    border-left: 5px solid #8bc34a;
+    padding: 15px;
+    margin: 25px 0;
+    border-radius: 4px;
+    color: #2e7d32;
+    min-height: 50px; 
+    display: flex;
+    align-items: center;
+}
+
+.texto-respuesta {
+    margin: 0;
+    font-style: italic;
+}
+
+
+.historial-container {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+    background-color: #fafafa;
+    min-height: 50px;
+}
