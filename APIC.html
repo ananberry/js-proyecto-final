@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ChefIA - Generador de Recetas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="logo"><a href="#">BolomboloHealthiesAIChef</a></div>
+
+    <ul class="nav-links" role="menu" aria-hidden="false">
+      <li role="none"><a role="menuitem" href="#inicio">Inicio</a></li>
+      <li role="none"><a role="menuitem" href="#recetas">Recetas</a></li>
+      <li role="none"><a role="menuitem" href="#contacto">Contacto</a></li>
+    </ul>
+
+    <div class="hola" aria-hidden="false">
+      <label for="dark-mode-toggle" class="sr-only">Alternar modo oscuro</label>
+      <input type="checkbox" id="dark-mode-toggle" />
+      <label for="dark-mode-toggle" class="toggle-switch" aria-hidden="true"></label>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content" id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Generador de Recetas con IA</h1>
+      <p>Escribe los ingredientes que tienes, el tipo de cocina y para cuántas personas. Obtén una receta con pasos e imagenes.</p>
+
+      <form id="recipe-form" class="recipe-form" aria-describedby="help-text">
+        <div class="form-group">
+          <label for="ingredients">Ingredientes (separar con comas):</label>
+          <textarea id="ingredients" rows="3" placeholder="Ej: potatoes, carrot, coconut cream" required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group flex-1">
+            <label for="cuisine">Tipo de cocina:</label>
+            <input id="cuisine" type="text" placeholder="ej: italian, mexican, japanese">
+          </div>
+
+          <div class="form-group" style="width:140px;">
+            <label for="servings">Para cuántas personas:</label>
+            <input id="servings" type="number" min="1" value="1">
+          </div>
+        </div>
+
+        <div style="margin-top:14px;">
+          <button id="generate-btn" class="cta-button" type="submit">Generar Receta</button>
+        </div>
+      </form>
+
+      <div id="loading" class="loading" aria-live="polite" style="display:none;">⏳ Generando receta...</div>
+
+      <div id="recipe-result" class="recipe-result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contacto">
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+        <a href="#">Soporte</a>
+      </div>
+      <p class="copyright">© 2025 BolomboloHealthies</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
